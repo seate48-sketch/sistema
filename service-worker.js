@@ -11,14 +11,14 @@
 // service worker esquecer o cache antigo e buscar tudo de novo.
 // ============================================================
 
-const CACHE_VERSION = 'v38';
+const CACHE_VERSION = 'v39';
 const CACHE_NAME = 'seate-cache-' + CACHE_VERSION;
 
 const APP_SHELL = [
-    './style.css?v=38',
-    './config.js?v=38',
-    './supabase-client.js?v=38',
-    './common.js?v=38',
+    './style.css?v=39',
+    './config.js?v=39',
+    './supabase-client.js?v=39',
+    './common.js?v=39',
     './icons/icon-192.png',
     './icons/icon-512.png',
     './icons/apple-touch-icon.png'
